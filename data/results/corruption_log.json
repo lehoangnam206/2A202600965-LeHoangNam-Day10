@@ -1,0 +1,51 @@
+{
+  "input_rows": 23,
+  "output_rows": 23,
+  "operations": [
+    {
+      "type": "drop_latest_records",
+      "count": 2,
+      "paper_ids": [
+        "10.21203/rs.3.rs-9882260/v1",
+        "10.54254/2753-8818/2026.dl34055"
+      ]
+    },
+    {
+      "type": "blank_summary",
+      "paper_ids": [
+        "10.22214/ijraset.2026.82233",
+        "10.32473/flairs.39.1.141782"
+      ]
+    },
+    {
+      "type": "inject_summary_noise",
+      "paper_ids": [
+        "10.55041/isjem07213",
+        "10.1093/sleep/zsag091.0346"
+      ]
+    },
+    {
+      "type": "truncate_title",
+      "paper_ids": [
+        "10.20944/preprints202604.0339.v1",
+        "10.70121/001c.158711"
+      ]
+    },
+    {
+      "type": "stale_publication_date",
+      "paper_ids": [
+        "10.36085/jsai.v9i1.9632",
+        "10.4018/979-8-3373-5017-2.ch003"
+      ],
+      "published": "2016-06-12"
+    },
+    {
+      "type": "duplicate_rows",
+      "count": 2,
+      "paper_ids": [
+        "10.22214/ijraset.2026.82233",
+        "10.32473/flairs.39.1.141782"
+      ]
+    }
+  ]
+}

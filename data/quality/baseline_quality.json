@@ -1,0 +1,64 @@
+{
+  "report_name": "baseline",
+  "total_rows": 23,
+  "total_checks": 9,
+  "passed_checks": 9,
+  "failed_checks": 0,
+  "success": true,
+  "checks": [
+    {
+      "name": "row_count_positive",
+      "passed": true,
+      "observed": 23,
+      "expected": "> 0"
+    },
+    {
+      "name": "row_count_minimum",
+      "passed": true,
+      "observed": 23,
+      "expected": ">= 10"
+    },
+    {
+      "name": "paper_id_not_null",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 blank"
+    },
+    {
+      "name": "paper_id_unique",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 duplicates"
+    },
+    {
+      "name": "title_not_blank",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 blank"
+    },
+    {
+      "name": "summary_min_length",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 rows below 40 chars"
+    },
+    {
+      "name": "text_for_embedding_not_blank",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 blank"
+    },
+    {
+      "name": "published_parseable",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 invalid dates"
+    },
+    {
+      "name": "freshness_threshold",
+      "passed": true,
+      "observed": 0,
+      "expected": "0 rows older than 180 days"
+    }
+  ]
+}

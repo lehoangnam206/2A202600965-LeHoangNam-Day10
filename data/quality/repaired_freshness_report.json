@@ -1,0 +1,12 @@
+{
+  "total_rows": 23,
+  "latest_published": "2026-06-02",
+  "oldest_published": "2025-12-19",
+  "stale_rows": 0,
+  "fresh_rows": 23,
+  "freshness_threshold_days": 180,
+  "min_age_days": 8,
+  "max_age_days": 173,
+  "mean_age_days": 106,
+  "is_fresh": true
+}
